@@ -7,4 +7,6 @@
 
 4. Application常见的方法？
 
+5. Application的作用？
+
 
